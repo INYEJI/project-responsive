@@ -1,0 +1,1721 @@
+/* 와이드 pc  */
+.videoBox {
+   width: 100%;
+   height: 100vh;
+   position: relative;
+   overflow: hidden;
+}
+#videoBG {
+   position: fixed;
+   top: 50%;
+   left: 50%;
+
+   width: auto;
+   height: auto;
+   min-width: 100%;
+   min-height: 100%;
+
+   transform: translate(-50%, -50%);
+   z-index: -1;
+
+   object-fit: cover;
+}
+#imgBG{
+	position:fixed; /*고정=>fixed/ 스크롤처리=>absolute */
+   left:50%;
+   top:50%; /*오른쪽, 아래에 여백을 두지않고 꽉차게 표시*/
+   width:auto;
+   min-width:100%; /*동영상 너비를 꽉차게*/
+   height:auto;
+   min-height:100%; /*동영상 높이를 꽉차게*/
+  transform:translateX(-50%) translateY(-50%);
+   z-index:-100;
+   display:none;
+}
+.slogan{
+   display: block;
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+}
+.down {
+    display: block;
+    position: absolute;
+    left: 50%;
+    bottom: 8%;
+    z-index: 10;
+    animation: ani 1s infinite alternate;
+}
+.down > span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 2.5rem;
+}
+@keyframes ani {
+    0% {
+        transform: translateX(-50%) scale(1);
+        opacity: 1;
+        color: #fff;
+    }
+
+    100% {
+        transform: translateX(-50%) scale(1.1);
+        opacity: 0.8;
+        color: #888;
+    }
+}
+
+#content{
+   width:100%; 
+   margin:0;
+   box-sizing: border-box;
+   z-index: 1;
+}
+
+
+/* 콘텐츠1 - game result */
+.gamecenter{
+   background: var(--color-main);
+}
+.gamecenter .gc_inner{
+   width: 90%;
+   margin: 0 5%;
+   padding: 150px 0 170px;
+}
+.gamecenter .gc_inner > h3{
+   font-family: "Teko", sans-serif;
+   color: #fff;
+   font-size: 4rem;
+   font-weight: 600;
+   letter-spacing: 4px;
+   margin-bottom: 100px;
+}
+.gamecenter .gc_inner .game_wrap{
+   display: flex;
+   justify-content: center;
+   gap: 20px;
+}
+.gamecenter .gc_inner .game_wrap .result{
+   flex: 65;
+   background: var(--color-sub2);
+   border-radius: 20px;
+}
+.gamecenter .gc_inner .game_wrap .next{
+   flex: 35;
+   background: #fff;
+   border-radius: 20px;
+}
+.gamecenter .gc_inner .result .score_box {
+    width: 100%;
+    padding: 30px 40px;
+    box-sizing: border-box;
+}
+.gamecenter .gc_inner .result .game_date {
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+.gamecenter .gc_inner .result .teams {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.gamecenter .gc_inner .result .team {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.gamecenter .gc_inner .result .team_type {
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+.gamecenter .gc_inner .result .team_logo {
+    display: block;
+    width: 150px;
+    height: 150px;
+    max-width: 100%;
+    object-fit: contain;
+}
+.gamecenter .gc_inner .result .team_name {
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-align: center;
+    word-break: keep-all;
+}
+.gamecenter .gc_inner .result .score_area {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    white-space: nowrap;
+}
+.gamecenter .gc_inner .result .away_score,
+.gamecenter .gc_inner .result .home_score {
+    color: rgba(255, 255, 255, .5);
+    font-family: "Teko", sans-serif;
+    font-size: 5rem;
+    font-weight: 700;
+}
+.gamecenter .gc_inner .result .score_area .winner {
+    color: #ffd000;
+}
+.gamecenter .gc_inner .result .colon {
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 700;
+}
+.gamecenter .gc_inner .next .next_box {
+    width: 100%;
+    height: 100%;
+    padding: 25px 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.gamecenter .gc_inner .next .next_top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.gamecenter .gc_inner .next .next_top strong {
+    color: var(--color-main);
+    font-size: 1.7rem;
+}
+.gamecenter .gc_inner .next .d_day {
+    background: var(--color-main);
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 30px;
+    font-size: .9rem;
+    font-weight: 700;
+}
+.gamecenter .gc_inner .next .next_teams {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.gamecenter .gc_inner .next .next_teams .team {
+    width: 38%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gamecenter .gc_inner .next .team_logo {
+    display: block;
+    width: 100px;
+    height: 100px;
+    max-width: 100%;
+    object-fit: contain;
+}
+.gamecenter .gc_inner .next .vs {
+    color: #999;
+    font-family: "Teko", sans-serif;
+    font-size: 1.7rem;
+}
+.gamecenter .gc_inner .next .next_team_name {
+    color: #222;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-align: center;
+    word-break: keep-all;
+}
+.gamecenter .gc_inner .next .next_info {
+    text-align: center;
+    color: #999;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+.gamecenter .gc_inner .next .next_btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    padding: 15px 0;
+    margin-top: auto;
+    background: var(--color-back2);
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+.gamecenter .gc_inner .result .pitcher_info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+.gamecenter .gc_inner .result .pitcher_info p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+    font-size: 1rem;
+}
+.gamecenter .gc_inner .result .pitcher_info span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25px;
+    height: 25px;
+    background: #fff;
+    color: var(--color-main);
+    border-radius: 50%;
+    font-size: .8rem;
+    font-weight: 700;
+}
+.gamecenter .gc_inner .result .pitcher_info strong {
+    font-weight: 600;
+}
+.gamecenter .gc_inner .game_wrap .loading,
+.gamecenter .gc_inner .game_wrap .empty_message {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+    padding: 30px;
+    margin: 0;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.6;
+}
+.gamecenter .gc_inner .result .loading,
+.gamecenter .gc_inner .result .empty_message {
+    color: #fff;
+}
+.gamecenter .gc_inner .next .loading,
+.gamecenter .gc_inner .next .empty_message {
+    color: #777;
+}
+.gamecenter .gc_inner .next .next_empty {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 300px;
+    padding: 25px 30px;
+    box-sizing: border-box;
+}
+.gamecenter .gc_inner .next .next_empty strong {
+    color: var(--color-main);
+    font-family: "Teko", sans-serif;
+    font-size: 1.7rem;
+    font-weight: 400;
+    margin: 0;
+}
+.gamecenter .gc_inner .next .next_empty p {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    color: #999;
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-align: center;
+    margin: 0;
+}
+.gamecenter .gc_inner .result .loading_box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    min-height: 300px;
+}
+.gamecenter .gc_inner .result .loading_spinner {
+    width: 35px;
+    height: 35px;
+    border: 3px solid rgba(255, 255, 255, .3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: loadingRotate .8s linear infinite;
+}
+@keyframes loadingRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+.gamecenter .gc_inner .result .loading_box p {
+    color: #fff;
+    font-size: 1rem;
+}
+.gamecenter .gc_inner .next .next_empty {
+    display: flex;
+    flex-direction: column;
+    min-height: 300px;
+    height: 100%;
+    box-sizing: border-box;
+}
+.gamecenter .gc_inner .next .next_empty p {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #999;
+}
+.gamecenter .gc_inner .next .next_empty .next_btn {
+    margin-top: auto;
+    flex-shrink: 0;
+}
+.gamecenter .mobile_schedule_btn {
+    display: none;
+}
+
+
+
+/* 콘텐츠2 - about us */
+.aboutus{
+   background: #fff;
+   transition: background-color 0.8s ease;
+}
+.aboutus.bg_change {
+    background-color: rgba(255,255,255,0.8);
+}
+.aboutus .aboutus_inner{
+   width: 90%;
+   margin: 0 5%;
+   padding: 150px 0;
+}
+.aboutus .aboutus_inner > strong {
+   font-family: "Teko", sans-serif;
+  display: block;
+  font-size: 5rem;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1.05;
+  letter-spacing: 2px;
+  color: var(--color-back2);
+}
+.aboutus .aboutus_inner strong span {
+   font-family: "Teko", sans-serif;
+   color: transparent;
+   -webkit-text-stroke: 2px var(--color-back2);
+}
+.aboutus .aboutus_inner >  p {
+  margin-top: 18px;
+  font-size: 1.5rem;
+  line-height: 1.8;
+  color: #666;
+}
+.aboutus .aboutus_inner .sl_intro{
+   display: grid;
+   /* 4개의 열을 동일한 비율로 */
+   grid-template-columns: repeat(4, minmax(0, 1fr));
+   /* 행 높이는 내용에 맞게 */
+   grid-template-rows: auto auto auto auto;
+   grid-template-areas: 
+            'a a b b'
+            'a a c c'
+            'd d f g'
+            'e e f g'
+   ;
+   gap: 30px;
+   width: 100%;
+   padding: 100px 0;
+}
+.aboutus .aboutus_inner .sl_intro li{
+   display: block;
+   min-width: 0;
+}
+.aboutus .aboutus_inner .sl_intro li strong{
+   display: block;
+   font-family: "Teko", sans-serif;
+   color: var(--color-main);
+   font-size: 2.3rem;
+   margin-bottom: 30px;
+   font-weight: 500;
+}
+.aboutus .aboutus_inner .sl_intro li p{
+   display: block;
+   font-size: 1.2rem;
+   text-align: justify;
+}
+.aboutus .aboutus_inner .sl_intro img{
+   display: block;
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}
+.aboutus .aboutus_inner .sl_intro li:nth-of-type(1){grid-area: a;}
+.aboutus .aboutus_inner .sl_intro li:nth-of-type(2){grid-area: b;}
+.aboutus .aboutus_inner .sl_intro li:nth-of-type(3){grid-area: c;}
+.aboutus .aboutus_inner .sl_intro li:nth-of-type(4){grid-area: d;}
+.aboutus .aboutus_inner .sl_intro li:nth-of-type(5){grid-area: e;}
+.aboutus .aboutus_inner .sl_intro li:nth-of-type(6){grid-area: f;}
+.aboutus .aboutus_inner .sl_intro li:nth-of-type(7){grid-area: g;}
+
+.aboutus .aboutus_inner .champions{
+   background: url(../images/main/aboutus/cham1.png) center / cover no-repeat;
+}
+.aboutus .aboutus_inner .champions > strong{
+   display: block;
+   font-family: "Teko", sans-serif;
+   color: #fff;
+   font-size: 2.3rem;
+   margin-bottom: 30px;
+   padding: 50px;
+   font-weight: 500;
+}
+.aboutus .aboutus_inner .champions > span{
+   display: block;
+   color: #000;
+   font-size: 3rem;
+   padding-left: 50px;
+   font-weight: 700;
+}
+.aboutus .aboutus_inner .champions > span strong{
+   font-family: "Teko", sans-serif;
+   font-size: 8rem;
+   color: var(--color-point);
+   vertical-align: baseline;
+}
+.aboutus .aboutus_inner .champions .emblem {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.aboutus .aboutus_inner .champions .emblem_mobile{
+   display: none;
+}
+.aboutus .aboutus_inner .champions .emblem li {
+    flex: 1;
+    min-width: 0;
+    height: 250px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+.aboutus .aboutus_inner .champions .emblem li > div {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px 10px;
+    box-sizing: border-box;
+
+    transition: all 0.4s ease;
+}
+/* 앞면 */
+.aboutus .aboutus_inner .champions .emblem li .front {
+    background: var(--color-back2);
+    opacity: 1;
+}
+.aboutus .aboutus_inner .champions .emblem li .front img {
+    display: block;
+    width: 100%;
+    max-width: 120px;
+    height: auto;
+    object-fit: contain;
+}
+.aboutus .aboutus_inner .champions .emblem li .front span {
+    position: absolute;
+    bottom: 15px;
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 700;
+}
+/* 뒷면 */
+.aboutus .aboutus_inner .champions .emblem li .back {
+    background: var(--color-point);
+    opacity: 0;
+    text-align: center;
+    pointer-events: none;
+}
+.aboutus .aboutus_inner .champions .emblem li .back strong {
+    display: block;
+    color: var(--color-sub2);
+    font-size: 2.3rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.aboutus .aboutus_inner .champions .emblem li .back p {
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    word-break: keep-all;
+}
+.aboutus .aboutus_inner .champions .emblem li .back span {
+    display: block;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.6;
+}
+.aboutus .aboutus_inner .champions .emblem li .back span:nth-of-type(2){
+   color: var(--color-back2);
+}
+/* 호버 시 */
+.aboutus .aboutus_inner .champions .emblem li:hover .front {
+    opacity: 0;
+}
+.aboutus .aboutus_inner .champions .emblem li:hover .back {
+    opacity: 1;
+    transform: scale(1.1);
+    pointer-events: auto;
+}
+.aboutus .aboutus_inner .history{
+   display: grid;
+   grid-template-columns: repeat(2,1fr) 2fr;
+   grid-auto-rows: auto;
+   grid-template-areas: 
+            'a . . '
+            'b c . '
+            '. d e '
+   ;
+   gap: 20px;
+   width: 100%;
+   padding: 100px 0 70px 0 ;
+}
+.aboutus .aboutus_inner .history li{
+   display: block;
+   min-width: 0;
+}
+.aboutus .aboutus_inner .history li img {
+   display: block;
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}
+.aboutus .aboutus_inner .history li:nth-of-type(1){grid-area: a;}
+.aboutus .aboutus_inner .history li:nth-of-type(2){grid-area: b;}
+.aboutus .aboutus_inner .history li:nth-of-type(3){grid-area: c;}
+.aboutus .aboutus_inner .history li:nth-of-type(4){grid-area: d;}
+.aboutus .aboutus_inner .history li:nth-of-type(5){grid-area: e; padding-left: 40px;}
+.aboutus .aboutus_inner .history li dl dt{
+   display: block;
+   font-family: "Teko", sans-serif;
+   color: var(--color-main);
+   font-size: 2.3rem;
+   margin-bottom: 30px;
+   font-weight: 500;
+}
+.aboutus .aboutus_inner .history li dl dd{
+   display: block;
+   font-size: 1.4rem;
+   line-height: 1.5;
+}
+.aboutus .aboutus_inner .history li dl dd span{
+   display: inline;
+   color: var(--color-sub2);
+   font-size: 1.4rem;
+   font-weight: 600;
+   padding-right: 10px;
+}
+.aboutus .aboutus_inner .top{
+justify-content: center;
+}
+
+/* 콘텐츠3 - players */
+.players{
+   background: #cccccc ;
+}
+.players .pl_inner{
+   width: 90%;
+   margin: 0 5%;
+   padding: 100px 0 200px 0;
+}
+.players .pl_inner > img{
+   width: 70%;
+   display: block;
+   margin: 0 auto;
+}
+.players .pl_inner .track{
+   position: relative;
+   left: 50%;
+   transform: translateX(-50%);
+}
+.players .pl_inner .track .fixed_item{
+   width: 330px; 
+   height: 300px; 
+   position: absolute; 
+   z-index: 10;
+   background: var(--color-back2); 
+   color: #fff; 
+   font-size: 2.2rem;
+	font-family: "Teko", sans-serif;
+   font-weight: 700;
+	top: 15px;
+   display: flex;
+   justify-content: center;
+	align-items: center;
+}
+.players .pl_inner .track .train{
+   display: flex;
+   transition: all .2s ease-out;
+   position: relative;
+	width: auto;
+   height: 360px;
+}
+.players .pl_inner .track .train ul{
+   display: flex; 
+   position: absolute;
+   top: 0;
+   left: 0;
+}			
+.players .pl_inner .track .train li{
+	flex: none;
+   width: 330px;
+   height: auto;
+   margin: 15px;
+   background: #ccc;
+	position: relative;
+   overflow: hidden;
+}
+.players .pl_inner .track .train ul li img{
+   width: 100%;
+}
+/* 카드 뒷면 */
+.players .pl_inner .track .train ul li .player_info{
+   opacity: 0;
+   background: var(--color-sub2);
+   pointer-events: none;
+   position: absolute;
+   inset: 0;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap: 20px;
+}
+.players .pl_inner .track .train ul li .player_info strong{
+   display: block;
+   font-size: 3rem;
+   color: var(--color-point);
+}
+.players .pl_inner .track .train ul li .player_info span{
+   display: block;
+   font-size: 1.5rem;
+   color: #fff;
+}
+.players .pl_inner .track .train ul li .player_info p{
+   display: block;
+   font-size: 2rem;
+   color: #fff;
+}
+/* 호버 시 */
+.players .pl_inner .track .train ul li:hover .player_info{
+   opacity: 1;
+   transform: scale(1.1);
+   pointer-events: auto;
+}
+.players .pl_inner .track .train ul li:hover img{
+   opacity: 0;
+   transform: scale(1.05);
+}
+/* 첫 번째 트랙: 왼쪽 */
+#playerTrack1 .fixed_item {
+    left: 0;
+}
+/* 두 번째 트랙: 가운데 */
+#playerTrack2 .fixed_item {
+    left: 50%;
+    transform: translateX(-50%);
+}
+/* 세 번째 트랙: 오른쪽 */
+#playerTrack3 .fixed_item {
+   left: auto;
+   right: 0;
+}
+.players .pl_inner .more{
+   display: none;
+}
+
+
+/* 콘텐츠4 - lionstv */
+.lionstv .hilight{
+   background-color:var(--color-main);
+}
+.lionstv .hilight .hl_inner{
+   width: 90%;
+   margin: 0 5%;
+   padding: 150px 0;   
+}
+.lionstv .hilight .hl_inner .top,
+.lionstv .behind .bh_inner .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 100px;
+}
+.lionstv .hilight .hl_inner strong{
+   display: block;
+   font-family: "Teko", sans-serif;
+   color: #fff;
+   font-size: 4rem;
+   letter-spacing: 4px;
+}
+.lionstv .hilight .hl_inner .more{
+   color: #fff;
+   border: 1px solid #fff;
+}
+
+.lionstv .hilight .hl_inner ul,
+.lionstv .behind .bh_inner ul{
+   display: flex;
+   gap: 20px;
+}
+.lionstv .hilight .hl_inner ul li,
+.lionstv .behind .bh_inner ul li {
+   flex: 1;
+   min-width: 0;
+}
+.lionstv .hilight .hl_inner ul li a,
+.lionstv .behind .bh_inner ul li a{
+   position: relative;
+}
+.lionstv .hilight .hl_inner ul li a > img,
+.lionstv .behind .bh_inner ul li a > img{
+   display: block;
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   object-position: center;
+}
+.lionstv .hilight .hl_inner ul li a div:nth-of-type(1),
+.lionstv .behind .bh_inner ul li a div:nth-of-type(1){
+   position: absolute;
+   top: 45%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   width: 20%;
+}
+img.playbtn{
+   width: 100%;
+}
+.lionstv .hilight .hl_inner ul li a div:nth-of-type(2){
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   color: #fff;
+   font-size: 1.1rem;
+   padding: 20px 0;
+}
+.lionstv .behind{
+   background-color: #fff;
+}
+.lionstv .behind .bh_inner{
+   width: 90%;
+   margin: 0 5%;
+   padding: 150px 0;   
+}
+.lionstv .behind .bh_inner strong{
+   display: block;
+   font-family: "Teko", sans-serif;
+   color: var(--color-main);
+   font-size: 4rem;
+   letter-spacing: 4px;
+   text-align: right;
+}
+.lionstv .behind .bh_inner ul li a div:nth-of-type(2){
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   color: #000;
+   font-size: 1.1rem; 
+   padding: 20px 0;  
+}
+.lionstv .hilight .hl_inner .top .more_btn{
+   border-bottom: 2px solid #fff;
+   color: #fff;
+}
+
+/* 모달 전체 배경 */
+.video_modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .85);
+    z-index: 9999;
+}
+.video_modal .modal_box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 1100px;
+}
+.video_modal .video_area {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+.video_modal .video_area iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+.video_modal .modal_close {
+    position: absolute;
+    top: -50px;
+    right: 0;
+    border: 0;
+    background: none;
+    color: #fff;
+    font-size: 2.5rem;
+    cursor: pointer;
+}
+
+
+
+/* 콘텐츠5 - gallery */
+.gallery{
+   background: var(--color-back2); 
+   position: relative;
+   overflow: hidden;
+}
+.gallery .gl_inner{
+   width: 90%;
+   margin: 0 5%;
+   padding: 150px 0;
+}
+.gallery .bg_slogan {
+   font-family: "Teko", sans-serif;
+  position: absolute;
+  right: -40px;
+  top: 30px;
+  z-index: 0;
+  font-size: clamp(64px, 11vw, 150px);  
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1;
+  white-space: nowrap;                          /* 한 줄 유지 */
+  color: transparent;                           /* 글자 안쪽은 비움 */
+  -webkit-text-stroke: 2px rgba(255,255,255,.08); /* 외곽선만 연하게 */
+  pointer-events: none;                         /* 클릭 방해 안 하게 */
+  user-select: none;
+}
+.gallery > *:not(.bg_slogan) {
+  position: relative;
+  z-index: 1;
+}
+.gallery strong {
+   font-family: "Teko", sans-serif;
+  display: block;
+  font-size: 5rem;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1.05;
+  letter-spacing: 2px;
+  color: #fff;
+}
+.gallery strong span {
+   font-family: "Teko", sans-serif;
+  color: transparent;
+  -webkit-text-stroke: 2px #fff;
+}
+.gallery strong + p {
+  margin-top: 18px;
+  font-size: 1.5rem;
+  line-height: 1.8;
+  color: rgba(255,255,255,.85);
+  margin-bottom: 100px;
+}
+.gallery .gl_inner ul{
+   display: grid;
+   grid-template-columns: repeat(4, minmax(0, 1fr));
+   grid-auto-rows: 0.8fr;
+   grid-template-areas: 
+            'a b b c'
+            'a e d h'
+            'g e f h'
+            'i i j j'
+   ;
+   gap: 20px;
+   width: 100%;
+   margin-bottom: 50px;
+}
+.gallery .gl_inner ul li{
+   display: block;
+   min-width: 0;
+   overflow: hidden;
+}
+.gallery .gl_inner ul li img{
+   display: block;
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   transition: all 0.5s ease;
+}
+.gallery .gl_inner ul li:hover img {
+    transform: scale(1.05);
+}
+.gallery .gl_inner ul li:nth-of-type(1){grid-area: a;}
+.gallery .gl_inner ul li:nth-of-type(2){grid-area: b;}
+.gallery .gl_inner ul li:nth-of-type(3){grid-area: c;}
+.gallery .gl_inner ul li:nth-of-type(4){grid-area: d;}
+.gallery .gl_inner ul li:nth-of-type(5){grid-area: e;}
+.gallery .gl_inner ul li:nth-of-type(6){grid-area: f;}
+.gallery .gl_inner ul li:nth-of-type(7){grid-area: g;}
+.gallery .gl_inner ul li:nth-of-type(8){grid-area: h;}
+.gallery .gl_inner ul li:nth-of-type(9){grid-area: i;}
+.gallery .gl_inner ul li:nth-of-type(10){grid-area: j;}
+.gallery .gl_inner ul li:nth-of-type(11){display: none;}
+.gallery .gl_inner .top{
+   justify-content: center;
+}
+.gallery .gl_inner .more_btn{
+   border-bottom: 2px solid #fff;
+   color: #fff;
+}
+/* 일반 pc */
+@media screen and (max-width:1280px) {
+	
+}
+
+/* 테블릿 */
+@media screen and (max-width:1024px) {
+    .slogan {
+      position: absolute;
+      width: 90%;
+      margin: 0 auto;
+   }
+   .slogan img {
+      display: block;
+      width: 100%;
+      height: auto;
+   }
+   .gamecenter .gc_inner {
+      width: 90%;
+      margin: 0 auto;
+      padding: 50px 0;
+   }
+   .aboutus .aboutus_inner .sl_intro{
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      /* 행 높이는 내용에 맞게 */
+      grid-auto-rows: auto;
+      grid-template-areas: 
+            'a b'
+            'd f'
+            'g e'
+      ;
+      gap: 20px;
+      padding: 50px 0;
+   }
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(1){grid-area: a;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(2){grid-area: b;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(3){display: none;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(4){grid-area: d;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(5){grid-area: e;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(6){grid-area: f;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(7){grid-area: g;}
+   .aboutus .aboutus_inner .history{
+   display: grid;
+   grid-template-columns: repeat(2,1fr) 2fr;
+   grid-auto-rows: auto;
+   grid-template-areas: 
+            'a . . '
+            'b c e '
+            'd d e '
+   ;
+   gap: 20px;
+   width: 100%;
+   padding: 100px 0 70px 0 ;
+}
+   .aboutus .aboutus_inner .history li:nth-of-type(1){grid-area: a;}
+   .aboutus .aboutus_inner .history li:nth-of-type(2){grid-area: b;}
+   .aboutus .aboutus_inner .history li:nth-of-type(3){grid-area: c;}
+   .aboutus .aboutus_inner .history li:nth-of-type(4){grid-area: d;}
+   .aboutus .aboutus_inner .history li:nth-of-type(5){grid-area: e; padding-left: 20px;}
+   .aboutus .aboutus_inner .history li dl dt{
+      display: block;
+      font-family: "Teko", sans-serif;
+      color: var(--color-main);
+      font-size: 2.3rem;
+      margin-bottom: 30px;
+      font-weight: 500;
+   }
+   .aboutus .aboutus_inner .history li dl dd{
+      display: block;
+      font-size: 1.3rem;
+      line-height: 1.5;
+   }
+   .aboutus .aboutus_inner .history li dl dd span{
+      display: inline;
+      color: var(--color-sub2);
+      font-size: 1.4rem;
+      font-weight: 600;
+      padding-right: 10px;
+   }
+   .aboutus .aboutus_inner .champions .emblem {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+   }
+   .players .pl_inner{
+      width: 90%;
+      margin: 0 auto;
+      padding: 70px 0;
+   }
+   .players .pl_inner .track .train li {
+      width: 220px;
+      height: 310px;
+      margin: 15px;
+      background: #fff;
+
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+   }
+   .players .pl_inner .track .train ul li > img {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: contain;
+      flex-shrink: 0;
+   }
+   .players .pl_inner .track .train ul li .player_info {
+      position: static;
+      inset: auto;
+
+      width: 100%;
+      height: 90px;
+      padding: 10px 15px;
+      box-sizing: border-box;
+
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-content: center;
+      align-items: baseline;
+      justify-content: flex-start;
+      gap: 5px 10px;
+
+      background: var(--color-sub2);
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+      pointer-events: auto;
+   }
+   .players .pl_inner .track .fixed_item {
+      width: 220px;
+      height: 310px;
+      font-size: 1.8rem;
+   }
+   .players .pl_inner .track .train {
+      height: 360px;
+   }
+    .players .pl_inner .track .train ul li .player_info strong {
+        font-size: 2rem;
+        line-height: 1;
+        color: var(--color-point);
+    }
+    .players .pl_inner .track .train ul li .player_info span {
+        font-size: .9rem;
+        color: #fff;
+    }
+    .players .pl_inner .track .train ul li .player_info p {
+        flex-basis: 100%;
+        margin: 0;
+        font-size: 1.2rem;
+        color: #fff;
+    }
+     /* 모바일에서는 PC 호버 효과 제거 */
+    .players .pl_inner .track .train ul li:hover .player_info {
+        opacity: 1;
+        transform: none;
+        pointer-events: auto;
+    }
+    .players .pl_inner .track .train ul li:hover > img {
+        opacity: 1;
+        transform: none;
+    }
+    .players .pl_inner .track {
+        width: 100vw;
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+   .lionstv .hilight .hl_inner .swiper1 .pagination1,
+   .lionstv .behind .bh_inner .swiper2 .pagination2{
+      display: none;
+   }
+
+   .lionstv .hilight .hl_inner ul li a div:nth-of-type(1),
+   .lionstv .behind .bh_inner ul li a div:nth-of-type(1){
+      position: absolute;
+      top: 30%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 20%;
+   }
+
+   .gallery .gl_inner ul{
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-auto-rows: 0.8fr;
+      grid-template-areas: 
+               'a b b'
+               'a c f'
+               'k k k'
+               'i j j'
+      ;
+      gap: 20px;
+      width: 100%;
+      margin-bottom: 50px;
+   }
+   .gallery .gl_inner ul li:nth-of-type(1){grid-area: a;}
+   .gallery .gl_inner ul li:nth-of-type(2){grid-area: b;}
+   .gallery .gl_inner ul li:nth-of-type(3){grid-area: c;}
+   .gallery .gl_inner ul li:nth-of-type(4){display: none;}
+   .gallery .gl_inner ul li:nth-of-type(5){display: none;}
+   .gallery .gl_inner ul li:nth-of-type(6){grid-area: f;}
+   .gallery .gl_inner ul li:nth-of-type(7){display: none;}
+   .gallery .gl_inner ul li:nth-of-type(8){display: none;}
+   .gallery .gl_inner ul li:nth-of-type(9){grid-area: i;}
+   .gallery .gl_inner ul li:nth-of-type(10){grid-area: j;}
+   .gallery .gl_inner ul li:nth-of-type(11){display: block; grid-area: k;}
+}
+
+/* 소형 테블릿 */
+@media screen and (max-width:768px) {
+   .slogan{
+      display: block;
+      position: absolute;
+      top: 40%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+   }
+   .slogan img {
+      display: block;
+      width: 100%;
+      height: auto;
+   }
+   .gamecenter .gc_inner > h3 {
+      font-size: 3rem;
+      text-align: center;
+      letter-spacing: 3px;
+      margin-bottom: 25px;
+   }
+   .gamecenter .game_wrap{
+      display: flex;
+      flex-direction: column;
+   }
+
+   .aboutus .aboutus_inner > strong {
+      font-size: 3rem;
+   }
+   .aboutus .aboutus_inner >  p{
+      font-size: 1.5rem;
+   }
+   .aboutus .aboutus_inner .sl_intro{
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      /* 행 높이는 내용에 맞게 */
+      grid-auto-rows: auto;
+      grid-template-areas: 
+               'a b'
+               'd d'
+               'g e'
+      ;
+      gap: 20px;
+      padding: 50px 0;
+   }
+   .aboutus .aboutus_inner .sl_intro li strong{
+      font-size: 1.8rem;
+   }
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(1){grid-area: a;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(2){grid-area: b;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(3){display: none;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(4){grid-area: d;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(5){grid-area: e;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(6){display: none;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(7){grid-area: g;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(5) span{display: none;}
+   .lionstv .hilight .hl_inner, .lionstv .behind .bh_inner {
+        width: 90%;
+        margin: 0 auto;
+        padding: 50px 0;
+    }
+    .lionstv .hilight .hl_inner .top strong, 
+    .lionstv .behind .bh_inner .top strong{
+        font-size: 2rem;
+        letter-spacing: 1px;
+    }
+    .lionstv .hilight .hl_inner .top,
+     .lionstv .behind .bh_inner .top {
+      margin-bottom: 50px;
+   }
+    /* Swiper */
+    .lionstv .hilight .hl_inner .swiper1,
+    .lionstv .behind .bh_inner .swiper2 {
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+    /* 슬라이드 목록 */
+    .lionstv .hilight .hl_inner .swiper1 .media_content,
+    .lionstv .behind .bh_inner .swiper2 .media_content {
+        display: flex;
+        align-items: stretch;
+        gap: 0;
+    }
+    /* 각 슬라이드 */
+    .lionstv .hilight .hl_inner .swiper1 .swiper-slide,
+    .lionstv .behind .bh_inner .swiper2 .swiper-slide {
+        flex: 0 0 auto;
+        min-width: 0;
+        height: auto;
+    }
+    /* 영상 링크 */
+    .lionstv .hilight .hl_inner .swiper1 .swiper-slide > a ,
+    .lionstv .behind .bh_inner .swiper2 .swiper-slide > a{
+        display: block;
+        width: 100%;
+    }
+    /* 재생 버튼 */
+    .lionstv .hilight .hl_inner .swiper1 .swiper-slide a div:nth-of-type(1),
+     .lionstv .behind .bh_inner .swiper2 .swiper-slide a div:nth-of-type(1){
+        position: absolute;
+        top: 45%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 20%;
+        margin: 0;
+    }
+    /* 영상 제목 및 날짜 */
+    .lionstv .hilight .hl_inner .swiper1 .swiper-slide a div:nth-of-type(2),
+     .lionstv .behind .bh_inner .swiper2 .swiper-slide a div:nth-of-type(2) {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 12px 0;
+        margin: 0;
+        font-size: .8rem;
+    }
+    /* 긴 제목 말줄임 */
+    .lionstv .hilight .hl_inner .swiper1 .swiper-slide a div:nth-of-type(2) p,
+     .lionstv .behind .bh_inner .swiper2 .swiper-slide a div:nth-of-type(2) p {
+        flex: 1;
+        min-width: 0;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+    /* 날짜 */
+    .lionstv .hilight .hl_inner .swiper1 .swiper-slide a div:nth-of-type(2) span,
+     .lionstv .behind .bh_inner .swiper2 .swiper-slide a div:nth-of-type(2) span {
+        flex-shrink: 0;
+    }
+   /* 페이지네이션 전체 */
+   .lionstv .hilight .hl_inner .swiper1 .pagination1,
+   .lionstv .behind .bh_inner .swiper2 .pagination2 {
+      position: absolute;
+      top: auto;
+      bottom: 0;
+      left: 50%;
+      right: auto;
+
+      transform: translateX(-50%);
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+
+      width: auto !important;
+      margin: 0;
+      z-index: 10;
+   }
+   /* 기본 바 */
+   .lionstv .hilight .hl_inner .pagination1 .swiper-pagination-bullet,
+   .lionstv .behind .bh_inner .swiper2 .pagination2 .swiper-pagination-bullet {
+      position: static; /* 핵심! */
+      width: 30px;
+      height: 4px;
+      margin: 0 !important;
+
+      background: rgba(255, 255, 255, .4);
+      opacity: 1;
+      border-radius: 10px;
+
+      transform: none;
+   }
+   .lionstv .behind .bh_inner .swiper2 .pagination2 .swiper-pagination-bullet{
+      background: rgba(21, 0, 0, 0.4);
+   }
+   .lionstv .hilight .hl_inner .pagination1 .swiper-pagination-bullet-active,
+   .lionstv .behind .bh_inner .swiper2 .pagination2 .swiper-pagination-bullet-active {
+      background: var(--color-point);
+      opacity: 1;
+   }
+   .gallery strong{
+      font-size: 3rem;
+   }
+   .gallery strong + p {
+      font-size: 1.5rem;
+   }
+}
+
+/* 모바일 */
+@media screen and (max-width:640px) {
+   .gamecenter .gc_inner {
+      width: 90%;
+      margin: 0 auto;
+      padding: 50px 0;
+   }
+   .gamecenter .gc_inner > h3 {
+      font-size: 2rem;
+      text-align: center;
+      letter-spacing: 3px;
+      margin-bottom: 25px;
+   }
+   .gamecenter .gc_inner .game_wrap {
+      display: block;
+   }
+   .gamecenter .gc_inner .game_wrap .result {
+      width: 100%;
+      border-radius: 12px;
+   }
+   .gamecenter .gc_inner .game_wrap .next {
+      display: none;
+   }
+   .gamecenter .gc_inner .result .score_box {
+      padding: 25px 15px 15px;
+      display: flex;
+      flex-direction: column;
+   }
+   .gamecenter .gc_inner .result .teams {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto auto;
+      row-gap: 15px;
+   }
+   .gamecenter .gc_inner .result .team {
+      display: contents;
+   }
+   .gamecenter .gc_inner .result .score_area {
+      grid-column: 1 / -1;
+      grid-row: 1;
+      justify-content: space-evenly;
+   }
+   .gamecenter .gc_inner .result .away .team_name {
+      grid-column: 1;
+      grid-row: 2;
+   }
+   .gamecenter .gc_inner .result .home .team_name {
+      grid-column: 2;
+      grid-row: 2;
+   }
+   .gamecenter .gc_inner .result .team {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+   }
+   .gamecenter .gc_inner .result .team_type{
+      display: none;
+   }
+   .gamecenter .gc_inner .result .team_name {
+      font-size: .95rem;
+      margin: 0;
+      white-space: nowrap;
+      letter-spacing: -1px;
+   }
+   .gamecenter .gc_inner .result .score_area {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      width: auto;
+   }
+   .gamecenter .gc_inner .result .away_score,
+   .gamecenter .gc_inner .result .home_score {
+      font-size: 5rem;
+      line-height: 1;
+   }
+   .gamecenter .gc_inner .result .colon {
+      font-size: 3rem;
+   }
+   .gamecenter .gc_inner .result .game_date {
+      order: 2;
+      margin: 20px 0 0;
+      font-size: .85rem;
+      text-align: center;
+      line-height: 1.6;
+      color: #111;
+      font-weight: 600;
+   }
+   .gamecenter .gc_inner .result .loading,
+   .gamecenter .gc_inner .result .empty_message,
+   .gamecenter .gc_inner .result .loading_box {
+      min-height: 160px;
+   }
+   .gamecenter .mobile_schedule_btn {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+   width: 100%;
+   min-height: 48px;
+   margin: 20px auto 0;
+
+   background: #fff;
+   color: var(--color-main);
+   border-radius: 10px;
+
+   font-size: 1rem;
+   font-weight: 700;
+   text-decoration: none;
+   transition: all .3s;
+   }
+   .gamecenter .mobile_schedule_btn:hover {
+      background: #fff;
+   }
+
+   .aboutus .aboutus_inner{
+      width: 90%;
+      margin: 0 auto;
+      padding: 50px 0;
+   }
+   .aboutus .aboutus_inner > strong {
+      font-size: 2rem;
+   }
+   .aboutus .aboutus_inner >  p{
+      font-size: 1.1rem;
+   }
+   .aboutus .aboutus_inner .sl_intro{
+      display: grid;
+      grid-template-columns: repeat(1,1fr);
+      /* 행 높이는 내용에 맞게 */
+      grid-auto-rows: auto;
+      grid-template-areas: 
+               'a'
+               'b'
+               'c'
+               'e'
+               'd'
+      ;
+      gap: 20px;
+      padding: 50px 0;
+   }
+   .aboutus .aboutus_inner .sl_intro li strong{
+      font-size: 1.8rem;
+   }
+   .aboutus .aboutus_inner .sl_intro li p{
+      display: block;
+      font-size: 1rem;
+      text-align: justify;
+   }
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(1){grid-area: a;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(2){grid-area: b;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(3){grid-area: c;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(4){display: none;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(5){grid-area: d;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(6){display:block; grid-area: e;}
+   .aboutus .aboutus_inner .sl_intro li:nth-of-type(7){display: none;}
+
+   .aboutus .aboutus_inner .champions > strong{
+      font-size: 2rem;
+      font-size: 1.8rem;
+      padding: 20px;
+   }
+   .aboutus .aboutus_inner .champions > span{
+      padding-left: 20px;
+   }
+   .aboutus .aboutus_inner .champions .emblem {
+      display: none;
+   }
+   .aboutus .aboutus_inner .champions .emblem_mobile{
+      display: flex;
+      justify-content: space-evenly;
+      font-size: 1.2rem;
+      color: #000; 
+   }
+   .aboutus .aboutus_inner .champions .emblem_mobile li{
+      background: #999;
+      border-radius: 10px;
+      padding: 5px;
+      margin-bottom: 20px;
+   }
+   .aboutus .aboutus_inner .champions .emblem_mobile li:nth-of-type(5){
+      background: var(--color-point);
+   }
+
+   .aboutus .aboutus_inner .history{
+      display: grid;
+      grid-template-columns: repeat(1,1fr);
+      grid-auto-rows: auto;
+      grid-template-areas: 
+               'd '
+               'e '
+      ;
+      gap: 50px;
+      padding: 50px 0 70px 0 ;
+   }
+   .aboutus .aboutus_inner .history li:nth-of-type(1){display: none;}
+   .aboutus .aboutus_inner .history li:nth-of-type(2){display: none;}
+   .aboutus .aboutus_inner .history li:nth-of-type(3){display: none;}
+   .aboutus .aboutus_inner .history li:nth-of-type(4){grid-area: d;}
+   .aboutus .aboutus_inner .history li:nth-of-type(5){grid-area: e; padding-left: 0;}
+   .aboutus .aboutus_inner .history li dl dd{
+      font-size: 1rem;
+      }
+   .aboutus .aboutus_inner .history li dl dd span{
+      font-size: 1.2rem;
+   }
+
+   .players .pl_inner{
+      width: 90%;
+      margin: 0 auto;
+      padding: 70px 0;
+   }
+   .players .pl_inner .track .train li {
+      width: 176px;
+      height: 248px;
+      margin: 15px;
+      background: #fff;
+
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+   }
+   .players .pl_inner .track .train ul li > img {
+      display: block;
+      width: 100%;
+      height: 176px;
+      object-fit: contain;
+      flex-shrink: 0;
+   }
+   .players .pl_inner .track .train ul li .player_info {
+      position: static;
+      inset: auto;
+
+      width: 100%;
+      height: 90px;
+      padding: 10px 15px;
+      box-sizing: border-box;
+
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-content: center;
+      align-items: baseline;
+      justify-content: flex-start;
+      gap: 5px 10px;
+
+      background: var(--color-sub2);
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+      pointer-events: auto;
+   }
+   .players .pl_inner .track .fixed_item {
+      width: 176px;
+      height: 248px;
+      font-size: 1.8rem;
+   }
+   .players .pl_inner .track .train {
+      height: 300px;
+   }
+    .players .pl_inner .track .train ul li .player_info strong {
+        font-size: 1.5rem;
+        line-height: 1;
+        color: var(--color-point);
+    }
+    .players .pl_inner .track .train ul li .player_info span {
+        font-size: .9rem;
+        color: #fff;
+    }
+    .players .pl_inner .track .train ul li .player_info p {
+        flex-basis: 100%;
+        margin: 0;
+        font-size: 1rem;
+        color: #fff;
+    }
+   
+   /* 3개 트랙의 fixed_item 모두 왼쪽 정렬 */
+    #playerTrack1 .fixed_item,
+    #playerTrack2 .fixed_item,
+    #playerTrack3 .fixed_item {
+        left: 0;
+        right: auto;
+        transform: none;
+    }
+    .players .pl_inner .more{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      width: 100%;
+      min-height: 48px;
+      margin: 20px auto 0;
+
+      background: #fff;
+      color: var(--color-main);
+      border-radius: 10px;
+
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all .3s;
+   }
+
+   .gallery .gl_inner {
+        width: 90%;
+        margin: 0 auto;
+        padding: 50px 0;
+    }
+    .gallery .gl_inner > strong {
+      font-size: 2rem;
+   }
+   .gallery .gl_inner >  p{
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+   }
+   .gallery .gl_inner ul{
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      grid-auto-rows: 0.8fr;
+      grid-template-areas: 
+               'b b'
+               'a c'
+               'a f'
+               'k k'
+      ;
+      gap: 10px;
+      width: 100%;
+      margin-bottom: 50px;
+   }
+   .gallery .gl_inner ul li:nth-of-type(1){grid-area: a;}
+   .gallery .gl_inner ul li:nth-of-type(2){grid-area: b;}
+   .gallery .gl_inner ul li:nth-of-type(3){grid-area: c;}
+   .gallery .gl_inner ul li:nth-of-type(4){display: none;}
+   .gallery .gl_inner ul li:nth-of-type(5){display: none;}
+   .gallery .gl_inner ul li:nth-of-type(6){grid-area: f;}
+   .gallery .gl_inner ul li:nth-of-type(7){display: none;}
+   .gallery .gl_inner ul li:nth-of-type(8){display: none;}
+   .gallery .gl_inner ul li:nth-of-type(9){display: none;}
+   .gallery .gl_inner ul li:nth-of-type(10){display: none;}
+   .gallery .gl_inner ul li:nth-of-type(11){display:block; grid-area: k;}
+}
+
+
+

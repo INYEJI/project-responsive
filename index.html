@@ -1,0 +1,611 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>삼성라이온즈</title>
+<link rel="shortcut icon"  type="image/x-icon"  href="./favicon.ico">
+<link rel="apple-touch-icon-precomposed" href="./app_icon.png">
+<link rel="apple-touch-startup-image" href="./startup.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+<link rel="stylesheet" href="./css/common.css">
+<link rel="stylesheet" href="./css/layout.css">
+<link rel="stylesheet" href="./css/aos.css">
+<script src="https://kit.fontawesome.com/ebc3f60c75.js" crossorigin="anonymous"></script>
+<script> 
+	window.addEventListener("load",function(){ 
+			setTimeout(scrollTo,0,0,1); //상단의 주소표시줄을 위로 강제로 올린다.
+	},false); 
+</script>
+</head>
+
+<body>
+   <div id="skipNav">
+	   <a href="#content">본문바로가기</a>
+	   <a href="#gnb">네비게이션바로가기</a>
+   </div>
+
+	<!-- 스플래시 스크린 화면 -->
+		<div id="splash-screen">
+		<!-- 로고나 이미지 경로를 넣으세요 -->
+			<img src="./startup.png" alt="Splash" class="splash-logo">
+		</div>
+
+<div id="wrap">
+
+	<div class="videoBox">
+		<video autoplay loop muted id="videoBG"></video>
+		<img src="./images/back.png" id="imgBG" alt="">
+		<div class="slogan">
+			<img src="./images/slogan.png" alt="">
+		</div>
+		<a class="down" href="#">
+			<span>
+				<i class="fa-solid fa-baseball" style="color: rgb(255, 255, 255);"></i>
+				<i class="fa-solid fa-angles-down" style="color: rgb(255, 255, 255);"></i>
+			</span>
+		</a>
+	</div>
+	
+	<header id="headerArea">
+		<!-- 헤더영역로드 -->
+	</header>
+	
+	<main id="content">
+		<article>
+			<h2 class="hidden">본문콘텐츠영역</h2>
+			
+			<section class="gamecenter">
+				<div class="gc_inner">
+					<h3>GAME RESULT</h3>
+					<div class="game_wrap">
+						<div class="result">
+							<div class="loading_box">
+								<span class="loading_spinner"></span>
+								<p>경기 결과를 불러오는 중...</p>
+							</div>
+						</div>
+						<div class="next"></div>
+						<!-- 모바일 전용 경기 일정 버튼 -->
+						<a href="https://www.koreabaseball.com/Schedule/Schedule.aspx"
+						class="mobile_schedule_btn"
+						target="_blank"
+						rel="noopener noreferrer">
+							경기 일정 보기
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<section class="aboutus">
+				<h3 class="hidden">ABOUT US</h3>
+				<div class="aboutus_inner">
+					<strong>LEGACY OF <br><span>THE LIONS</span></strong>
+					<P>1982년부터 이어온 푸른 자부심, <br>승리를 향한 사자군단의 끝없는 도전을 만나보세요.</P>
+					<ul class="sl_intro">
+						<li><img src="./images/main/aboutus/sl1.png" alt=""></li>
+						<li>
+							<strong>SAMSUNG LIONS</strong>
+							<p>1982년 한국 프로야구의 시작과 함께 탄생한 삼성 라이온즈는 대구·경북을 연고로 성장해 온 대한민국 대표 명문 야구단입니다. 프로야구 원년부터 한국 야구의 역사와 함께해 온 삼성 라이온즈는 오랜 전통과 자부심을 바탕으로 수많은 명승부와 감동의 순간을 만들어 왔습니다. 시대를 대표하는 선수들의 활약과 끊임없는 도전은 구단의 역사를 더욱 빛나게 했으며, 팬들의 뜨거운 응원 속에서 대한민국 프로야구를 상징하는 구단 중 하나로 자리매김했습니다. 창단 이후 수많은 변화와 도전을 거쳐온 삼성 라이온즈는 언제나 그라운드 위에서 새로운 가능성을 증명하며, 한국 프로야구의 발전과 함께 승리의 역사를 써 내려가고 있습니다.
+							</p>
+						</li>
+						<li>
+							<p>
+								삼성 라이온즈는 끊임없는 도전과 승리를 향한 집념으로 그 가치를 증명해 왔습니다. 1985년 창단 첫 통합우승을 시작으로, 2002년 첫 한국시리즈 우승과 2011년부터 2014년까지 이어진 4년 연속 통합우승은 구단 역사에 빛나는 순간으로 남아 있습니다. 수많은 우승의 영광과 위대한 선수들이 남긴 발자취는 삼성 라이온즈만의 전통과 자부심이 되었으며, 치열한 승부 속에서도 끝까지 포기하지 않는 강인한 정신은 세대를 넘어 이어지고 있습니다. 승리의 기쁨뿐 아니라 패배의 아쉬움까지 성장의 밑거름으로 삼으며, 매 순간 더 높은 목표를 향해 나아가는 도전 정신은 오늘날 삼성 라이온즈를 이끄는 변함없는 원동력입니다.
+							</p>
+						</li>
+						<li>
+							<p>
+								푸른 유니폼 아래 하나가 된 선수들과 팬들은 삼성 라이온즈를 움직이는 가장 큰 힘이자 구단의 자랑스러운 역사 그 자체입니다. 대구 삼성 라이온즈 파크를 가득 채우는 뜨거운 함성과 열정적인 응원은 선수들에게 새로운 용기와 에너지를 전하며, 그라운드 위에서 펼쳐지는 모든 순간을 더욱 특별하게 만듭니다. 세대를 이어 삼성 라이온즈를 응원해 온 팬들의 변함없는 사랑은 구단이 오랜 시간 성장할 수 있었던 든든한 기반이 되었습니다. 
+								<span>선수들이 흘린 땀과 팬들이 보내는 진심 어린 응원이 하나로 어우러질 때, 승리의 감동은 더욱 깊어집니다. 삼성 라이온즈는 단순한 야구단을 넘어 팬들과 기쁨과 아쉬움을 함께 나누고, 수많은 추억과 이야기를 쌓아가는 하나의 공동체로서 그 가치를 이어가고 있습니다.</span> 
+							</p>
+						</li>
+						<li>
+							<p>
+								삼성 라이온즈의 도전은 지금 이 순간에도 계속되고 있습니다. 오랜 역사와 전통 위에 새로운 가능성을 더하고, 변화하는 야구 환경 속에서 끊임없는 혁신과 성장을 추구하며 더 높은 목표를 향해 나아가고 있습니다. 젊은 선수들의 패기와 베테랑 선수들의 경험이 조화를 이루는 가운데, 새로운 세대의 선수들은 선배들이 쌓아온 명예와 자부심을 이어받아 또 다른 역사를 준비하고 있습니다.
+								<span> 삼성 라이온즈가 추구하는 미래는 단순히 하나의 승리에 머무르지 않습니다. 팬들에게 오래도록 기억될 감동을 선사하고, 다음 세대에도 자랑스럽게 이어질 구단의 가치를 만들어가는 것입니다. 푸른 열정이 그라운드를 가득 채우고 팬들의 함성이 승리의 순간으로 이어질 수 있도록, 삼성 라이온즈는 오늘도 멈추지 않는 도전으로 새로운 역사를 써 내려갑니다.</span>
+							</p>
+						</li>
+						<li><img src="./images/main/aboutus/sl2.png" alt=""></li>
+						<li><img src="./images/main/aboutus/sl3.png" alt=""></li>
+					</ul>
+					<div class="champions" data-aos="fade-up">
+						<strong>CHAMPIONS</strong>
+						<span><strong  class="count">0</strong>회 우승</span>
+						<ul class="emblem">
+							<li data-aos="zoom-in">
+								<div class="front">
+									<img src="./images/main/aboutus/em1.png" alt=""><span>1985</span>
+								</div>
+								<div class="back">
+									<strong>1985</strong>
+									<p>한국 프로야구 전,후기 통합우승</p>
+									<span></span>
+								</div>
+							</li>
+							<li data-aos="zoom-in" data-aos-duration="500">
+								<div class="front">
+									<img src="./images/main/aboutus/em2.png" alt=""><span>2002</span>
+								</div>
+								<div class="back">
+									<strong>2002</strong>
+									<p>한국시리즈 우승</p>
+									<span>LG VS 삼성</span>
+									<span>MVP 마해영</span>
+								</div>
+							</li>
+							<li data-aos="zoom-in" data-aos-duration="1000">
+								<div class="front">
+									<img src="./images/main/aboutus/em3.png" alt=""><span>2005</span>
+								</div>
+								<div class="back">
+									<strong>2005</strong>
+									<p>한국시리즈 우승</p>
+									<span>두산 VS 삼성</span>
+									<span>MVP 오승환</span>
+								</div>
+							</li>
+							<li data-aos="zoom-in" data-aos-duration="1500">
+								<div class="front">
+									<img src="./images/main/aboutus/em4.png" alt=""><span>2006</span>
+								</div>
+								<div class="back">
+									<strong>2006</strong>
+									<p>한국시리즈 우승</p>
+									<span>한화 VS 삼성</span>
+									<span>MVP 박진만</span>
+								</div>
+							</li>
+							<li data-aos="zoom-in" data-aos-duration="2000">
+								<div class="front">
+									<img src="./images/main/aboutus/em5.png" alt=""><span>2011</span>
+								</div>
+								<div class="back">
+									<strong>2011</strong>
+									<p>한국시리즈 우승</p>
+									<span>SK VS 삼성</span>
+									<span>MVP 오승환</span>
+								</div>
+							</li>
+							<li data-aos="zoom-in" data-aos-duration="2500">
+								<div class="front">
+									<img src="./images/main/aboutus/em6.png" alt=""><span>2012</span>
+								</div>
+								<div class="back">
+									<strong>2012</strong>
+									<p>한국시리즈 우승</p>
+									<span>SK VS 삼성</span>
+									<span>MVP 이승엽</span>
+								</div>
+							</li>
+							<li data-aos="zoom-in" data-aos-duration="3000">
+								<div class="front">
+									<img src="./images/main/aboutus/em7.png" alt=""><span>2013</span>
+								</div>
+								<div class="back">
+									<strong>2013</strong>
+									<p>한국시리즈 우승</p>
+									<span>두산 VS 삼성</span>
+									<span>MVP 박한이</span>
+								</div>
+							</li>
+							<li data-aos="zoom-in" data-aos-duration="3500">
+								<div class="front">
+									<img src="./images/main/aboutus/em8.png" alt=""><span>2014</span>
+								</div>
+								<div class="back">
+									<strong>2014</strong>
+									<p>한국시리즈 우승</p>
+									<span>넥센 VS 삼성</span>
+									<span>MVP 야마이코 나바로</span>
+								</div>
+							</li>
+						</ul>
+						<ul class="emblem_mobile">
+							<li>1985</li>
+							<li>2002</li>
+							<li>2005</li>
+							<li>2006</li>
+							<li>2011-14</li>
+						</ul>
+					</div>
+					<ul class="history">
+						<li data-aos="fade-up"><img src="./images/main/aboutus/hs1.png" alt=""></li>
+						<li data-aos="fade-up" data-aos-duration="500"><img src="./images/main/aboutus/hs2.png" alt=""></li>
+						<li data-aos="fade-up" data-aos-duration="1000"><img src="./images/main/aboutus/hs3.png" alt=""></li>
+						<li data-aos="fade-up" data-aos-duration="1500"><img src="./images/main/aboutus/hs4.png" alt=""></li>
+						<li>
+							<dl>
+								<dt>HISTORY</dt>
+								<dd><span>1982</span> 한국 프로야구의 시작, 삼성 라이온즈 창단</dd>
+								<dd><span>1985</span>전·후기 리그 통합우승, 새로운 역사</dd>
+								<dd><span>2002</span>창단 첫 한국시리즈 우승, 오랜 염원의 결실</dd>
+								<dd><span>2011-14</span>4년 연속 통합우승, 라이온즈 왕조의 전성기</dd>
+								<dd><span>2016</span>대구삼성라이온즈파크 개장, 새로운 시대의 시작</dd>
+								<dd><span>2021</span>6년 만의 포스트시즌 진출, 명가 재건의 시작</dd>
+								<dd><span>2026</span>한국시리즈 진출, 새로운 왕조를 향한 도전</dd>
+							</dl>
+						</li>
+					</ul>
+					<div class="top">
+						<a href="./sub1.html?num=1" class="more_btn">
+							<span>VIEW MORE</span>
+							<span class="material-symbols-outlined">north_east</span>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<section class="players">
+				<h3 class="hidden">players</h3>
+				<div class="pl_inner">
+					<img src="./images/main/players/main.png" alt="">
+					<div class="track" id="playerTrack1">
+						<div class="fixed_item">BATTERY</div>
+						<div class="train">
+							<ul>
+								<li>
+									<img src="./images/main/players/battery/1_26.png" alt="">
+									<div class="player_info">
+										<strong>26</strong>
+										<span>투수</span>
+										<p>이승현</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/battery/2_27.png" alt="">
+									<div class="player_info">
+										<strong>27</strong>
+										<span>투수</span>
+										<p>김태훈</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/battery/3_38.jpg" alt="">
+									<div class="player_info">
+										<strong>38</strong>
+										<span>투수</span>
+										<p>임기영</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/battery/4_59.png" alt="">
+									<div class="player_info">
+										<strong>59</strong>
+										<span>투수</span>
+										<p>페덱</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/battery/5_75.png" alt="">
+									<div class="player_info">
+										<strong>75</strong>
+										<span>투수</span>
+										<p>후라도</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/battery/6_20.png" alt="">
+									<div class="player_info">
+										<strong>20</strong>
+										<span>투수</span>
+										<p>최원태</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/battery/7_18.png" alt="">
+									<div class="player_info">
+										<strong>18</strong>
+										<span>투수</span>
+										<p>원태인</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/battery/8_47.png" alt="">
+									<div class="player_info">
+										<strong>47</strong>
+										<span>포수</span>
+										<p>강민호</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="track" id="playerTrack2">
+						<div class="fixed_item">INFIELDER</div>
+						<div class="train">
+							<ul>
+								<li>
+									<img src="./images/main/players/infielder/1_16.png" alt="">
+									<div class="player_info">
+										<strong>16</strong>
+										<span>내야수</span>
+										<p>류지혁</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/infielder/2_9.png" alt="">
+									<div class="player_info">
+										<strong>9</strong>
+										<span>내야수</span>
+										<p>박계범</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/infielder/3_0.png" alt="">
+									<div class="player_info">
+										<strong>0</strong>
+										<span>내야수</span>
+										<p>디아즈</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/infielder/4_56.jpg" alt="">
+									<div class="player_info">
+										<strong>56</strong>
+										<span>내야수</span>
+										<p>김상준</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/infielder/5_7.png" alt="">
+									<div class="player_info">
+										<strong>7</strong>
+										<span>내야수</span>
+										<p>이재현</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/infielder/6_30.png" alt="">
+									<div class="player_info">
+										<strong>30</strong>
+										<span>내야수</span>
+										<p>김영웅</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="track" id="playerTrack3">
+						<div class="fixed_item">OUTFIELDER</div>
+						<div class="train">
+							<ul>
+								<li>
+									<img src="./images/main/players/outfielder/1_34.jpg" alt="">
+									<div class="player_info">
+										<strong>34</strong>
+										<span>외야수</span>
+										<p>최형우</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/outfielder/2_32.png" alt="">
+									<div class="player_info">
+										<strong>32</strong>
+										<span>외야수</span>
+										<p>김헌곤</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/outfielder/3_5.jpg" alt="">
+									<div class="player_info">
+										<strong>5</strong>
+										<span>외야수</span>
+										<p>구자욱</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/outfielder/4_39.png" alt="">
+									<div class="player_info">
+										<strong>39</strong>
+										<span>외야수</span>
+										<p>김성윤</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/outfielder/5_58.png" alt="">
+									<div class="player_info">
+										<strong>58</strong>
+										<span>외야수</span>
+										<p>김지찬</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/outfielder/6_44.jpg" alt="">
+									<div class="player_info">
+										<strong>44</strong>
+										<span>외야수</span>
+										<p>김현준</p>
+									</div>
+								</li>
+								<li>
+									<img src="./images/main/players/outfielder/7_66.jpg" alt="">
+									<div class="player_info">
+										<strong>66</strong>
+										<span>외야수</span>
+										<p>박승규</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<a class="more" href="#">포지션별 전체보기</a>
+				</div>
+			</section>
+
+			<section class="lionstv">
+				<h3 class="hidden">lionstv</h3>
+				<div class="video_modal">
+					<div class="modal_box">
+						<button type="button" class="modal_close">&times;</button>
+						<div class="video_area"></div>
+					</div>
+				</div>
+				<div class="hilight">
+					<div class="hl_inner">
+						<div class="top">
+							<strong>GAME HILIGHT</strong>
+							<a href="./sub4.html?num=4" class="more_btn">
+								<span>VIEW MORE</span>
+								<span class="material-symbols-outlined">north_east</span>
+							</a>
+						</div>
+						<div class="swiper mySwiper swiper1">
+							<div class="swiper-pagination pagination1"></div>
+							<ul class="swiper-wrapper media_content">
+								<li class="swiper-slide">
+									<a href="https://www.youtube.com/watch?v=d-Gj31JYLBc&t=474s" title="[PO 5차전 H/L] KIA vs 삼성 (11.01)">
+										<img src="./images/main/lionstv/gh1.png" alt="">
+										<div>
+											<img class="playbtn" src="./images/main/lionstv/playbtn.png" alt="">
+										</div>
+										<div class="media_info">
+											<p>[PO 5차전 H/L] KIA vs 삼성 (11.01)</p>
+											<span>2026.11.01</span>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://www.youtube.com/watch?v=FNv3Dmalj4c&t=489s" title="[PO 3차전 H/L] 삼성 vs KIA (10.29)">
+										<img src="./images/main/lionstv/gh2.png" alt="">
+										<div>
+											<img class="playbtn" src="./images/main/lionstv/playbtn.png" alt="">
+										</div>
+										<div class="media_info">
+											<p>[PO 3차전 H/L] 삼성 vs KIA (10.29)</p>
+											<span>2026.10.29</span>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://www.youtube.com/watch?v=DLj-xnmoq2c&t=34s" title="[PO 2차전 H/L] KIA vs 삼성 (10.27)">
+										<img src="./images/main/lionstv/gh3.png" alt="">
+										<div>
+											<img class="playbtn" src="./images/main/lionstv/playbtn.png" alt="">
+										</div>
+										<div class="media_info">
+											<p>[PO 2차전 H/L] KIA vs 삼성 (10.27)</p>
+											<span>2026.10.27</span>
+										</div>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="behind">
+					<div class="bh_inner">
+						<div class="top">
+							<a href="./sub4.html?num=4" class="more_btn">
+								<span>VIEW MORE</span>
+								<span class="material-symbols-outlined">north_east</span>
+							</a>
+							<strong>BEHIND CONTENTS</strong>
+						</div>
+						<div class="swiper mySwiper swiper2">
+							<div class="swiper-pagination pagination2"></div>
+							<ul class="swiper-wrapper media_content">
+								<li class="swiper-slide">
+									<a href="https://www.youtube.com/watch?v=xkQ53uWKEHI" title="정상을 향해, 한 걸음 더 l 2026 KOREAN SERIES D-1">
+										<img src="./images/main/lionstv/bc1.png" alt="">
+										<div>
+											<img class="playbtn" src="./images/main/lionstv/playbtn.png" alt="">
+										</div>
+										<div class="media_info">
+											<p>정상을 향해, 한 걸음 더 l 2026 KOREAN SERIES D-1</p>
+											<span>2026.10.27</span>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://www.youtube.com/watch?v=J9xzvo7zuao&t=24s" title="2년의 기다림 끝, 후라도의 역투와 사자들의 투혼으로 다시 선 한국시리즈 #덕아웃1열📹 (11.01 KIA전)">
+										<img src="./images/main/lionstv/bc2.png" alt="">
+										<div>
+											<img class="playbtn" src="./images/main/lionstv/playbtn.png" alt="">
+										</div>
+										<div class="media_info">
+											<p>2년의 기다림 끝, 후라도의 역투와 사자들의 투혼으로...</p>
+											<span>2026.10.27</span>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://www.youtube.com/watch?v=lojq0CrS1PI" title="가자 꿈의 무대로! 한국시리즈 진출 확정 직후의 모습 #애프터매치(11.01 PO 5차전)">
+										<img src="./images/main/lionstv/bc3.png" alt="">
+										<div>
+											<img class="playbtn" src="./images/main/lionstv/playbtn.png" alt="">
+										</div>
+										<div class="media_info">
+											<p>가자 꿈의 무대로! 한국시리즈 진출 확정 직후의 모습</p>
+											<span>2026.10.27</span>
+										</div>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="gallery">
+				<h3 class="hidden">gallery</h3>
+				<div class="gl_inner">
+					<span class="bg_slogan" aria-hidden="true">WIN OR WOW</span>
+					<strong>MOMENTS OF <br><span>THE LIONS</span></strong>
+					<p>그라운드 위의 환호와 눈물,<br>사자군단의 뜨거웠던 순간을 사진으로 만나보세요.</p>
+					<ul>
+						<li><img src="./images/main/gallery/1.png" alt=""></li>
+						<li><img src="./images/main/gallery/2.png" alt=""></li>
+						<li><img src="./images/main/gallery/3.png" alt=""></li>
+						<li><img src="./images/main/gallery/4.png" alt=""></li>
+						<li><img src="./images/main/gallery/5.png" alt=""></li>
+						<li><img src="./images/main/gallery/6.png" alt=""></li>
+						<li><img src="./images/main/gallery/7.png" alt=""></li>
+						<li><img src="./images/main/gallery/8.png" alt=""></li>
+						<li><img src="./images/main/gallery/9.png" alt=""></li>
+						<li><img src="./images/main/gallery/10.png" alt=""></li>
+						<li><img src="./images/main/gallery/11.png" alt=""></li>
+					</ul>
+					<div class="top">
+						<a href="./sub5.html?num=5" class="more_btn">
+							<span>VIEW MORE</span>
+							<span class="material-symbols-outlined">north_east</span>
+						</a>
+					</div>
+				</div>
+			</section>
+		</article>
+	</main>
+	
+	
+	<footer id="footerArea">
+		 <!-- 푸터영역로드 -->
+	</footer>
+</div>	
+
+<script src="./js/jquery-1.12.4.min.js"></script>
+<script src="./js/jquery-migrate-1.4.1.min.js"></script>
+<script src="./js/swiper.min.js"></script>
+<script src="./js/common.js"></script>
+<script src="./js/video.js"></script>
+<script src="./js/game.js"></script>
+<script src="./js/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+<script src="./js/main.js"></script>
+<script>
+	$('#headerArea').load('./common/header.html',function(){
+	$.getScript('./js/common.js');
+	});
+	$('#footerArea').load('./common/footer.html');
+</script>
+<script>
+	sessionStorage.removeItem('splashVisited');
+</script>
+<script>
+      AOS.init({
+      });
+</script>
+</body>
+</html>

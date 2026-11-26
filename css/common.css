@@ -1,0 +1,337 @@
+@charset "UTF-8";
+/* Reset CSS  */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700&display=swap');
+/* font-family: 'Noto Sans KR', sans-serif; */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap');
+/* font-family: 'Roboto', sans-serif; */
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@300..700&display=swap');
+/* font-family: "Teko", sans-serif; */
+
+:root {
+  --color-main: #074CA1;
+  --color-point: #F4BF1E;
+  --color-sub1: #BEC0C2;
+  --color-sub2: #008CD8;
+  --color-back1: #0066B3;
+  --color-back2: #0A1B3D;
+}
+
+* { margin:0; padding:0; border:0; outline:0; vertical-align:top;
+-webkit-text-size-adjust:none; box-sizing: border-box; }
+html{font-size: 16px;}
+body {font-family:'Roboto', sans-serif; color:#333;}
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section { display:block; }
+ul, ol, dl { list-style:none; }
+img, video {border:0; vertical-align:top; }
+a, a:link {color:#333;text-decoration:none; display: block; }
+a:visited { color:#333; }
+a:hover, a:active {color:#333;text-decoration:none; }
+table { border-collapse:collapse; border-spacing:0; }
+input, select { vertical-align:middle; }
+label { cursor:pointer; }
+.blind,legend,hr,caption { display:block; overflow:hidden; position:absolute; top:0; left:-1000em; }
+i,em,address { font-style:normal; font-weight:normal; }
+p,li,dd{ line-height:1.5em}
+.hidden, #skipNav{display: block; position: absolute; left:-1000%; top:0; width: 1px; height: 1px;
+    overflow: hidden; color: #fff;}
+
+.top {
+display: flex;
+justify-content: space-between;
+align-items: center;
+width: 100%;
+}
+.top .more_btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    width: 160px;
+    padding: 12px 0;
+    border-bottom: 2px solid var(--color-main);
+    color: var(--color-main);
+    font-size: 1rem;
+    font-weight: 700;
+    transition: all .3s ease;
+}
+.more_btn > span:nth-of-type(2) {
+    font-size: 1.2rem;
+    transition: transform .3s ease;
+}
+
+/* 스플래시 스크린 전체 화면 설정 */
+#splash-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #074CA1; /* 배경 색상 */
+  display: none; /* 기본 상태는 숨김 및 투명 처리 */
+  opacity: 0;
+  visibility: hidden;
+  z-index: 9999; /* 최상단에 배치 */
+  transition:
+    opacity 0.5s ease-out,
+    visibility 0.5s; /* 사라질 때 애니메이션 */
+}
+/* 첫 방문자에게 스플래시를 노출할 때 붙일 클래스 */
+#splash-screen.active {
+  display: flex; /* 원래 가지고 있던 flex 정렬 활성화 */
+  justify-content: center;
+  align-items: center;
+  opacity: 1; /* 투명도 원복 */
+  visibility: visible; /* 가시성 원복 */
+}
+/* 스플래시 이미지 크기 및 애니메이션 (선택) */
+.splash-logo {
+  width: 100%; /* 이미지 크기 조절 */
+  height: auto;
+}
+/* 스플래시가 끝났을 때 적용할 클래스 */
+#splash-screen.fade-out {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* 헤더 공통 영역 */
+#wrap {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+#headerArea{
+   position:fixed; 
+   z-index: 100;
+   left:0; 
+   top: 0;
+   width: 100%;
+}	
+#headerArea	.headerInner{
+   width: 90%; 
+   margin: 0 5%;
+   display: flex; 
+   justify-content: space-between; 
+   align-items: center;
+}
+#headerArea .logo{
+   margin: 15px 0;
+}
+#headerArea .logo a{
+   display: block;
+   width: 100px;
+   height: 64px;
+   background: url(../images/common/logox2.png) no-repeat;
+   background-size: cover;
+   text-indent: -9999px;
+   overflow: hidden;
+}	
+#headerArea #gnb ul{
+   display: flex; 
+   gap: 20px;
+}
+#headerArea #gnb li a{
+   font-family: "Teko", sans-serif;
+   letter-spacing: 2px;
+   color:#fff; 
+   font-size:2rem;
+   font-weight: 400;
+   display:block; 
+   padding:10px 0; 
+   transition: all .5s;
+}
+#headerArea #gnb ul li a:hover{
+   color:var(--color-point);
+}
+
+/* 햄버거메뉴 */
+#headerArea .menu_ham {
+    position: absolute; 
+    right: 10px;
+    top: 12px;
+    height: 50px;
+    border-radius: 5px;
+    z-index:100 ; 
+    display: none;
+ }
+ #headerArea .menu_ham span {
+    width: 30px;
+    height: 4px;
+    background: #fff;
+    position: relative;
+    text-indent: -9999px;
+    display: block;
+    margin: 26px 15px;
+    border-radius: 5px;
+    transition: all .3s;
+ }
+ #headerArea .menu_ham span::before {
+    content: '';
+    display: block;
+    width: 30px;
+    height: 4px;
+    background: #fff;
+    position: absolute;
+    top: -7px;
+    left: 0;
+    border-radius: 5px;
+    transition: all .3s;
+ }
+ #headerArea .menu_ham span::after {
+    content: '';
+    display: block;
+    width: 30px;
+    height: 4px;
+    background: #fff;
+    position: absolute;
+    top: 7px;
+    left: 0;
+    border-radius: 5px;
+    transition: all .3s;
+ }
+ 
+ /* 메뉴가 열렸을때 */
+ #headerArea.mn_open .menu_ham span, 
+ #headerArea.mn_open .menu_ham span::before, 
+ #headerArea.mn_open .menu_ham span::after {
+    background: #fff;
+ }
+
+ #headerArea.mn_open .menu_ham span {
+    background: rgba(0,0,0,0);
+ }
+ #headerArea.mn_open .menu_ham span::before {
+    transform: rotate(45deg);
+    top: 0;
+ }
+ #headerArea.mn_open .menu_ham span::after {
+    transform: rotate(-45deg);
+    top: 0;
+ }
+
+
+
+/* 푸터 공통 영역 */
+#footerArea{
+   width: 100%;
+   padding: 30px 0; 
+   background: var(--color-sub1);
+}
+#footerArea .footer_inner{
+   text-align: center; 
+}
+#footerArea .footer_inner .footerlogo{
+   display: block;
+   width: 89px;
+   height: 57px;
+   background: url(../images/common/footerlogox2.png) no-repeat;
+   background-size: cover;
+   margin: 0 auto;
+}
+#footerArea .footer_inner p{
+   font-size: 0.9rem;
+   margin: 20px 0;
+}
+#footerArea .footer_inner .sns{
+   display: flex;
+   justify-content: center;
+   gap: 10px;
+}
+#footerArea .footer_inner .sns li .fa-brands,
+#footerArea .footer_inner .sns li .svg-inline--fa{
+   font-size: 2.3rem;
+}
+#footerArea .top_move{
+   width: 60px; 
+   height: 80px;
+   padding: 10px 0;
+   border-radius: 25px;
+   background: var(--color-back1);
+   box-shadow: 0 0 15px 1px rgba(0, 0, 0, .3);
+   position: fixed; 
+   right:20px; 
+   bottom: 100px;
+   z-index: 90;
+   display: none; 
+}
+#footerArea .top_move>span{
+   display: flex; 
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   gap: 20px;
+   font-size: 1.1rem;
+}
+
+
+/* 일반 pc */
+@media screen and (max-width:1280px) {
+	
+}
+
+/* 테블릿 */
+@media screen and (max-width:1024px) {
+	#headerArea #gnb li a{font-size: 1.5rem;}
+}
+
+/* 소형 테블릿 */
+@media screen and (max-width:768px) {
+
+   #headerArea .logo{
+   margin: 0;
+   }
+    /* 메뉴 햄버거로 바꿈 */
+    #headerArea .menu_ham {
+    top: 3px;
+   }
+    #headerArea .menuOpen{ display:block; }
+    #headerArea #gnb{
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      background: rgba(0, 0, 0, .95);
+      display: none;
+      padding-top: 80px;
+      overflow-y: auto;
+      z-index: 99;
+   }
+    #headerArea #gnb ul{flex-direction: column;}
+    #headerArea #gnb li{text-align:center }
+    #headerArea #gnb li a{display: block; padding: 20px 0;font-size: 1.5rem;}
+    #headerArea #gnb ul li a:hover{background:#fff ; color: #333;}
+    #headerArea .logo a {
+    background: url(../images/common/logo.png) center no-repeat;
+    background-size: 50px 32px;
+   }
+    #headerArea .menu_ham {
+      z-index: 100;
+   }
+
+  #footerArea .footer_inner .footerlogo{
+   display: block;
+   width: 44.5px;
+   height: 28.5px;
+   background: url(../images/common/footerlogo.png) no-repeat;
+   }
+   #footerArea .footer_inner p{
+   font-size: 0.8rem;
+   margin: 20px 0;
+   }
+   #footerArea .footer_inner .sns li .fa-brands,
+   #footerArea .footer_inner .sns li .svg-inline--fa{
+   font-size: 1.5rem;
+   }
+}
+
+/* 모바일 */
+@media screen and (max-width:640px) {
+	
+}
+
+/* 최소 사이즈 처리 */
+@media screen and (max-width:480px) {
+	#wrap { min-width:320px; }
+}

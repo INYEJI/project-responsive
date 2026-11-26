@@ -1,0 +1,199 @@
+/* 와이드 pc  */
+.videoBox {
+   width: 100%;
+   height: 100vh;
+   position: relative;
+   overflow: hidden;
+}
+
+#imgBG{
+	position:fixed; /*고정=>fixed/ 스크롤처리=>absolute */
+   left:50%;
+   top:50%; /*오른쪽, 아래에 여백을 두지않고 꽉차게 표시*/
+   width:auto;
+   min-width:100%; /*동영상 너비를 꽉차게*/
+   height:auto;
+   min-height:100%; /*동영상 높이를 꽉차게*/
+  transform:translateX(-50%) translateY(-50%);
+   z-index:-100;
+}
+
+.down {
+    display: block;
+    position: absolute;
+    left: 50%;
+    bottom: 8%;
+    z-index: 10;
+    animation: ani 1s infinite alternate;
+}
+.down > span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 2.5rem;
+    
+}
+@keyframes ani {
+    0% {
+        transform: translateX(-50%) scale(1);
+        opacity: 1;
+        color: #fff;
+    }
+
+    100% {
+        transform: translateX(-50%) scale(1.1);
+        opacity: 0.8;
+        color: #888;
+    }
+}
+
+#content{
+   width:100%; 
+   margin:0;
+   box-sizing: border-box;
+   z-index: 1;
+}
+
+#content h2{
+   font-family: "Teko", sans-serif;
+   position: absolute;
+   top: 8.2%;
+   text-align: center;
+   left: 10px;
+   width: 100%;
+   font-size: 5rem;
+   color: transparent;
+  -webkit-text-stroke: 2px #fff;
+   font-weight: 900;
+   font-style: italic;
+   line-height: 1.05;
+   letter-spacing: 4px;
+}
+
+.gallery{
+   background:#0a1b3de9 ;
+}
+.gallery .gl_inner{
+   width: 90%;
+   margin: 0 5%;
+   padding: 150px 0;
+}
+.gallery .gl_inner h3{
+   font-size: 4rem;
+   font-family: "Teko", sans-serif;
+   color: #fff;
+   text-align: center;
+}
+.gallery .gl_inner > p{
+   font-size: 2rem;
+   color: #ccc;
+   text-align: center;
+   margin-bottom: 200px;
+}
+.grid-item,.grid-sizer{
+   width: calc((100% - 60px) / 4);
+   height: auto;
+}
+.grid-item {
+   overflow: hidden;
+   border-radius:15px;
+   margin-bottom: 15px;
+   transition: all .5s;
+}
+.grid-item:hover {
+   box-shadow: 1px 1px 10px 1px rgba(30, 59, 244, 0.853);
+}
+/* 2칸 차지 */
+.grid-item.width2 {
+   width: calc((100% - 60px) / 4 * 2 + 20px);
+}
+.grid-item img{
+   display: block;
+   width:100%;
+   height: 100%;
+   object-fit: cover;
+   object-position: center;
+   transition: all .5s;
+}
+.grid-item:hover img{
+   filter: brightness(80%);
+   transform: scale(1.03);
+}
+.grid-item h4{text-align: center;
+}
+.grid-item p{text-align: center;
+}
+/* 일반 pc */
+@media screen and (max-width:1280px) {
+	#content h2{
+      top: 9.8%;
+      font-size: 5rem;
+   }
+}
+
+
+/* 테블릿 */
+@media screen and (max-width:1024px) {
+   #content h2{
+      top: 11%;
+      font-size: 4rem;
+   }
+	.gallery .gl_inner{
+      width: 90%;
+      margin: 0 auto;
+      padding: 50px 0;
+   }
+   .gallery .gl_inner h3{
+      font-size: 3rem;
+   }
+   .gallery .gl_inner > p{
+      font-size: 1.5rem;
+      margin-bottom: 100px;
+   }
+   .grid-item,.grid-sizer{
+      width: calc((100% - 40px) / 3);
+      height: auto;
+   }
+   .grid-item.width2{display: none;}
+}
+
+/* 소형 테블릿 */
+@media screen and (max-width:768px) {
+	#content h2{
+    top: 13%;
+    font-size: 4rem;
+  }
+}
+
+/* 모바일 */
+@media screen and (max-width:640px) {
+	#content h2{
+      top: 11%;
+      font-size: 3.5rem;
+   }
+   .gallery .gl_inner h3{
+      font-size: 2rem;
+   }
+   .gallery .gl_inner > p{
+      font-size: 1.1rem;
+      margin-bottom: 50px;
+   }
+   .grid-item,.grid-sizer{
+      width: calc((100% - 40px) / 2);
+      height: auto;
+   }
+   .grid .grid-item:nth-of-type(2){display: none;}
+   .grid .grid-item:nth-of-type(6){display: none;}
+   .grid .grid-item:nth-of-type(8){display: none;}
+   .grid .grid-item:nth-of-type(13){display: none;}
+   .grid .grid-item:nth-of-type(18){display: none;}
+   .grid .grid-item:nth-of-type(22){display: none;}
+
+   .grid-item:hover img {
+        transform: none;
+        filter: none;
+        box-shadow: none;
+    }
+}
